@@ -7,13 +7,37 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 > ### Bagaimana Node.js Bekerja?
 Berbeda dengan bahasa pemrograman sisi server pada umumnya yang bersifat blocking, Node.js bersifat non-blocking, sebagaimana halnya JavaScript bekerja. Node.js berjalan dengan basis event (event-driven). Maksud dari Blocking secara sederhana adalah, bahwa suatu kode program akan dijalankan hingga selesai, baru kemudian beralih ke kode program selanjutnya.
   > ### Kelebihan Memakai Node.js
-1.Node.js menggunakan bahasa pemrograman JavaScript yang diklaim sebagai bahasa pemrograman yang paling populer dan banyak dikenal oleh masyarakat luas
-2.Node.js mampu menangani ribuan koneksi bersamaan dengan penggunaan resource minimum untuk setiap prosesnya
-3.Node.js sangat diandalkan terutama untuk membuat aplikasi real-time
-4.Node.js adalah project open source, sehingga siapapun dapat melihat struktur kode dan juga dapat berkontribusi untuk pengembangannya
-5.Penggunaan JavaScript di sisi server dan juga client meminimalisir ketidakcocokan antar dua sisi lingkungan pemrograman, seperti terkait komunikasi data yang mana menggunakan struktur JSON yang sama di kedua sisi, validasi form yang sama yang dapat dijalankan di sisi server dan client, dan sebagainya.
-6.Database NoSQL seperti MongoDB dan CouchDB mendukung langsung Javascript sehingga interfacing dengan database ini akan jauh lebih mudah.
-7.Node.js memakai V8 yang selalu mengikuti perkembangan standar ECMAScript (nama standar resmi dari JavaScript, Namun JavaScript yang lebih dikenal dalam implementasinya), sehingga tidak perlu ada kekhawatiran bahwa browser tidak mendukung fitur-fitur di Node.js.
+1. Node.js menggunakan bahasa pemrograman JavaScript yang diklaim sebagai bahasa pemrograman yang paling populer dan 
+   banyak dikenal oleh masyarakat luas
+
+2. Node.js mampu menangani ribuan koneksi bersamaan dengan penggunaan resource minimum untuk setiap prosesnya
+
+3. Node.js sangat diandalkan terutama untuk membuat aplikasi real-time
+
+4. Node.js adalah project open source, sehingga siapapun dapat melihat struktur 
+   kode dan juga dapat berkontribusi untuk pengembangannya
+
+5. Penggunaan JavaScript di sisi server dan juga client meminimalisir ketidakcocokan antar dua sisi lingkungan 
+   pemrograman, seperti terkait komunikasi data yang mana menggunakan struktur JSON yang sama di kedua sisi, validasi form 
+   yang sama yang dapat dijalankan di sisi server dan client, dan sebagainya.
+
+6. Database NoSQL seperti MongoDB dan CouchDB mendukung langsung Javascript sehingga interfacing dengan database ini akan 
+   jauh lebih mudah.
+
+7. Node.js memakai V8 yang selalu mengikuti perkembangan standar ECMAScript (nama standar resmi dari JavaScript, Namun 
+   JavaScript yang lebih dikenal dalam implementasinya), sehingga tidak perlu ada kekhawatiran bahwa browser tidak 
+   mendukung fitur-fitur di Node.js.
+
   ### Ekosistem sistem operasi windows 10
-Ekosistem pada perangkat ini menggunakan Sistem Operasi Windows 10 untuk processornya sendiri mengunakan Intel® Core™ i5-8265U (6M Cache, up to 3.9 GHz)
+Ekosistem pada perangkat ini menggunakan Sistem Operasi Microsoft Windows 10 Home x64  untuk processornya sendiri mengunakan Intel® Core™ i5-8265U quad-core 1,6GHz TurboBoost 3,9GHz.
+
+  ### Langkah-langkah untuk melakukan istalasi NodeJS pada sistem operasi windows10 
+1. Download Node.JS Installer pada website resminya di https://nodejs.org/download/
+
+2. Jalankan file msi yang sudah didownload.
+
+3. Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai
+
+4. Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
+
 
