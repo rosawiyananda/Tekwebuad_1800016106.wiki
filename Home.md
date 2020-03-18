@@ -39,6 +39,20 @@ Ekosistem pada perangkat ini menggunakan Sistem Operasi Microsoft Windows 10 Hom
 3. Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai
 
 4. Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
+
+![image](https://user-images.githubusercontent.com/62321699/76937473-71140580-6927-11ea-9764-615c2bf6b7e6.png)
+
+![image](https://user-images.githubusercontent.com/62321699/76937501-7d985e00-6927-11ea-9d7d-20ebfa7d0614.png)
+
+![image](https://user-images.githubusercontent.com/62321699/76937533-89842000-6927-11ea-9f07-1bb9fc116c42.png)
+
+![image](https://user-images.githubusercontent.com/62321699/76937564-9b65c300-6927-11ea-8107-e94cbd2b1867.png)
+
+Untuk memastikan NodeJS sudah terinstal dengan baik dan sudah terdaftar di path (untuk Windows), buka jendela baru terminal atau cmd lalu ketikkan perintah berikut:
+
+node -v
+
+npm -v
 ![image](https://user-images.githubusercontent.com/62321699/76937096-b71c9980-6926-11ea-8861-22f923a3a069.png)
 
 
